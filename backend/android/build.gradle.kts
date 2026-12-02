@@ -1,6 +1,6 @@
 buildscript {
     repositories { mavenCentral() }
-    dependencies { classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21") }
+    dependencies { classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.20") }
 }
 
 plugins {

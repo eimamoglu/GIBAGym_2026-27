@@ -1,6 +1,5 @@
 plugins {
     base
-    kotlin("jvm") version "2.4.20"
 }
 subprojects {
     if (path == ":backend") return@subprojects
@@ -10,12 +9,8 @@ subprojects {
     group = "at.gibagym"
     version = "1.0.0"
     extensions.configure<JavaPluginExtension> {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
     }
     tasks.withType<Test>().configureEach { useJUnitPlatform() }
-}
-dependencies {
-    testImplementation(kotlin("test"))
-}
-kotlin {
-    jvmToolchain(8)
 }
