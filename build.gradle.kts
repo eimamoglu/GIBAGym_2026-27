@@ -4,7 +4,6 @@ plugins {
 subprojects {
     if (path == ":backend") return@subprojects
     if (path == ":backend:android") return@subprojects
-    if (path == ":demo-app") return@subprojects
     apply(plugin = "java-library")
     group = "at.gibagym"
     version = "1.0.0"

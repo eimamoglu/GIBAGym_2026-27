@@ -33,4 +33,8 @@ dependencies {
     ksp("androidx.room:room-compiler:2.8.5")
     androidTestImplementation("androidx.test:runner:1.7.0")
     androidTestImplementation("androidx.test.ext:junit:1.3.0")
+    testImplementation(kotlin("test"))
+}
+kotlin {
+    jvmToolchain(25)
 }
